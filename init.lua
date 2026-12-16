@@ -1048,5 +1048,8 @@ vim.keymap.set('n', '<leader>te', vim.cmd.Telescope)
 vim.keymap.set('n', '<leader>gg', vim.cmd.Git)
 vim.keymap.set('n', '<leader>ww', vim.cmd.w)
 
+vim.cmd.colorscheme("dracula")
+vim.cmd(":hi CursorLine guibg=#222222") -- darken cursor line
+
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
