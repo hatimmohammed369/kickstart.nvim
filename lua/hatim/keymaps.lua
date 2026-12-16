@@ -32,6 +32,10 @@ vim.keymap.set('n', 'N', "nzzzv")
 -- Replace visual block without yanking it (not Neovim default)
 vim.keymap.set("x", "<leader>p", '"_dP')
 
+-- Delete to void register with Space+d in normal/visual mode
+vim.keymap.set("n", "<leader>d", "\"_d")
+vim.keymap.set("v", "<leader>d", "\"_d")
+
 -- Issue a substitute command for word under cursor
 vim.keymap.set("n", "<leader>rw", ":%s/\\<<C-r><C-w>\\>/<C-r><C-w>/gI<Left><Left><Left>")
 
