@@ -26,8 +26,8 @@ vim.keymap.set("n", "<C-f>", "<C-f>zz")
 vim.keymap.set("n", "<C-b>", "<C-b>zz")
 
 -- Find next search and keep cursor in the middle of the screen
---vim.keymap.set('n', 'n', "nzzzv")
---vim.keymap.set('n', 'N', "nzzzv")
+vim.keymap.set('n', 'n', "nzzzv")
+vim.keymap.set('n', 'N', "nzzzv")
 
 -- Replace visual block without yanking it (not Neovim default)
 vim.keymap.set("x", "<leader>p", '"_dP')
