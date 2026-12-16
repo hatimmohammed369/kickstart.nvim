@@ -26,8 +26,8 @@ vim.opt.shiftwidth = 4
 vim.opt.mouse = ''
 
 vim.api.nvim_create_autocmd('TermOpen', {
-  pattern = '*',
-  command = 'startinsert!',
+    pattern = '*',
+    command = 'startinsert!',
 })
 
 vim.opt.background = 'dark'
