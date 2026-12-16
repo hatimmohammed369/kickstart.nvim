@@ -37,3 +37,6 @@ vim.cmd('hi clear MatchParen')
 --if vim.g.colors_name == 'dracula' then
 --  vim.api.nvim_set_hl(0, 'CursorLine', { bg = '#222222' })
 --end
+
+-- Source other config files
+require('hatim.autocommands')
