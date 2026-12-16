@@ -41,3 +41,4 @@ vim.cmd('hi clear MatchParen')
 -- Source other config files
 require('hatim.autocommands')
 require('hatim.keymaps')
+require('hatim.options')
