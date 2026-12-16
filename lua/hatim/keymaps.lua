@@ -119,3 +119,8 @@ vim.keymap.set("n", "<leader>nk", function()
 end)
 
 ---------------------------------------------------------------------------
+
+vim.keymap.set('n', 'zn', '<cmd>cnext<CR>zz')
+vim.keymap.set('n', 'zp', '<cmd>cprev<CR>zz')
+vim.keymap.set('n', '<leader>ln', '<cmd>lnext<CR>zz')
+vim.keymap.set('n', '<leader>lp', '<cmd>lprev<CR>zz')
