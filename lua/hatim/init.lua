@@ -11,15 +11,21 @@ vim.g.localmapleader = " "
 vim.opt.compatible = false
 
 -- Enable plugin Termdebug
-vim.cmd('packadd termdebug')
 vim.cmd [[ :tnoremap <Esc> <C-\><C-n> ]]
 
+local base = vim.fn.stdpath('state')
+local swap_dir = vim.fs.joinpath(base, 'swap')
+local backup_dir = vim.fs.joinpath(base, 'backup')
+
+vim.fn.mkdir(swap_dir, 'p')
+vim.fn.mkdir(backup_dir, 'p')
+
 -- Store swaps
-vim.opt.dir = "/home/hatim/.config/nvim/swap"
+vim.opt.directory = swap_dir
 
 -- Store backups
 vim.opt.backup = true
-vim.opt.backupdir = "/home/hatim/.config/nvim/backup"
+vim.opt.backupdir = backup_dir
 
 vim.opt.cindent = false
 vim.opt.shiftwidth = 4
