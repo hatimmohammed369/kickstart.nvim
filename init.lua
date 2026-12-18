@@ -744,8 +744,18 @@ do
     -- But for many setups, the LSP (`rust_analyzer`) will work just fine
     rust_analyzer = {},
     clangd = {},
-    basedpyright = {},
-
+    -- basedpyright = {
+    --   settings = {
+    --     basedpyright = {
+    --       analysis = {
+    --         diagnosticMode = 'openFilesOnly',
+    --         typeCheckingMode = 'standard',
+    --         useLibraryCodeForTypes = false,
+    --         autoImportCompletions = false,
+    --       },
+    --     },
+    --   },
+    -- },
     stylua = {}, -- Used to format Lua code
 
     -- Special Lua Config, as recommended by neovim help docs
@@ -918,6 +928,9 @@ do
 
     sources = {
       default = { 'lsp', 'path', 'snippets' },
+      providers = {
+        lsp = { timeout_ms = 200 },
+      }
     },
 
     snippets = { preset = 'luasnip' },
@@ -929,7 +942,7 @@ do
     -- the rust implementation via `'prefer_rust_with_warning'`
     --
     -- See `:help blink-cmp-config-fuzzy` for more information
-    fuzzy = { implementation = 'lua' },
+    fuzzy = { implementation = 'prefer_rust_with_warning' },
 
     -- Shows a signature help window while you type arguments for a function
     signature = { enabled = true },
