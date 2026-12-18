@@ -744,6 +744,7 @@ do
     -- But for many setups, the LSP (`rust_analyzer`) will work just fine
     rust_analyzer = {},
     clangd = {},
+    ty = {}, -- alternative python LSP
     -- basedpyright = {
     --   settings = {
     --     basedpyright = {
