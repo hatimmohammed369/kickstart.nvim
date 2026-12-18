@@ -11,6 +11,7 @@ vim.g.localmapleader = " "
 vim.opt.compatible = false
 
 -- Enable plugin Termdebug
+vim.cmd('packadd termdebug')
 vim.cmd [[ :tnoremap <Esc> <C-\><C-n> ]]
 
 local base = vim.fn.stdpath('state')
