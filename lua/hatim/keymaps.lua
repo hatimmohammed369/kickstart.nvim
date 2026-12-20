@@ -61,6 +61,9 @@ vim.keymap.set("i", "<C-a>", "<BS>", { silent = true })
 -- De-indent line in insert mode
 vim.keymap.set("i", "<C-s>", "<C-d>", { silent = true })
 
+-- Center stage when undoing
+vim.keymap.set("n", "u", "uzz", { silent = true })
+
 ---------------------------------------------------------------------------
 
 -- Explore current directory
